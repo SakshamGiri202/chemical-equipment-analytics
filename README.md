@@ -326,10 +326,6 @@ npm test
 - Frontend logs: Browser developer console
 - Desktop logs: Console output when running from terminal
 
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
 ## 🤝 Contributing
 
 1. Fork the repository
@@ -337,15 +333,3 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 3. Make your changes
 4. Add tests if applicable
 5. Submit a pull request
-
-## 📞 Support
-
-For issues and questions:
-- Check the troubleshooting section
-- Review API documentation
-- Examine sample data format
-- Verify environment setup steps
-
----
-
-**Built as an internship evaluation project demonstrating full-stack development capabilities.**
